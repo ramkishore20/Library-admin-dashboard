@@ -1,0 +1,77 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+body{
+  background-image: url(./assets/pexels-michael-d-beckwith-2150568551-31376610.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.appContainer{
+  padding-top: 20px;
+  padding-left: 60px;
+}
+.headerContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.headerBtn button{
+  padding: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  background-color: black;
+  color: white;
+}
+.mainContainer{
+  margin-top: 20px;
+  margin-left: 10px;
+}
+
+.adminContainer{
+  padding: 10px;
+  width: 300px;
+  border-radius: 10px;
+  background-color: #FBF5DD;
+}
+.cardContainer{
+  border: 1px solid black;
+  height: 150px;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #F2F2F2;
+}
+
+.innerContainer{
+  display: flex;
+  text-align: center;
+  justify-content: space-between;
+}
+
+.btnContainer{
+  display: flex;
+  gap: 10px;
+}
+
+.btnContainer button{
+  padding: 5px 10px;
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+
+.showBtn {
+  border: none;
+  border-bottom: 1px solid black;
+  cursor: pointer;
+}
