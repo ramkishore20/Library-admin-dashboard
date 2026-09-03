@@ -29,6 +29,11 @@ body{
 .mainContainer{
   margin-top: 20px;
   margin-left: 10px;
+  display: flex;
+  flex-direction: ;
+  gap: 10px;
+  flex-wrap: wrap;
+  
 }
 
 .adminContainer{
@@ -39,7 +44,7 @@ body{
 }
 .cardContainer{
   border: 1px solid black;
-  height: 150px;
+  height:auto;
   width: 300px;
   padding: 20px;
   border-radius: 10px;
@@ -74,4 +79,144 @@ body{
   border: none;
   border-bottom: 1px solid black;
   cursor: pointer;
+}
+
+.showContainer{
+  background-color:#F2F2F2 ;
+  border: 1px solid black;
+  height: 150px;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.addContainer{
+  display: flex;
+  gap: 400px;
+}
+
+.formContainer{
+  border: 1px solid black;
+  width: 250px;
+  height: 50%;
+  background-color: #F2F2F2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 30px;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.topContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.topContainer input{
+  width: 100%;
+  padding: 5px;
+}
+.bottomContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bottomContainer input {
+  width: 100%;
+  padding: 5px;
+}
+
+.bottomContainer textarea{
+  padding: 10px;
+}
+
+.bottomContainer button{
+  padding: 5px 20px;
+  margin-left: 35px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.form-overlay {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.xBtn{
+  display: flex;
+  width: 100%;
+  justify-content: end;
+}
+
+.xBtn button{
+  border: none;
+  background-color: #F2F2F2 ;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.editContainer{
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 5px;
+}
+
+.editContainer input{
+  border: none;
+  padding: 3px;
+}
+
+.editMainContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: left;
+  align-items:flex-start;
+}
+
+.saveBtn {
+  display: flex;
+  justify-content: flex-end;
+  align-items: end;
+}
+
+.saveBtn button{
+  border: none;
+  background-color: black;
+  color: white;
+  padding: 5px 5px;
+  margin-top: 10px;
+}
+
+.editShowMore{
+  background-color:#F2F2F2 ;
+  border: 1px solid black;
+  height: auto;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media (max-width: 400px) {
+  .appContainer{
+    padding-left: 30px;
+  }
 }
